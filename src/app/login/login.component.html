@@ -1,0 +1,28 @@
+<!-- login.component.html -->
+<div class="login-container">
+  <!-- Columna izquierda -->
+  <div class="login-form">
+    <h2>Iniciar Sesión</h2>
+
+    <div class="p-field">
+      <label for="usuario">Usuario</label>
+      <input id="usuario" type="text" pInputText placeholder="Escribe tu usuario" [(ngModel)]="username" />
+    </div>
+
+    <div class="p-field">
+      <label for="password">Contraseña</label>
+      <input id="password" type="password" pInputText placeholder="Escribe tu contraseña" [(ngModel)]="password" />
+    </div>
+
+    <button pButton label="Entrar" class="login-btn" (click)="login()"></button>
+
+    <!-- Línea de registro -->
+    <p class="register-link">
+      ¿No tienes cuenta? 
+      <a routerLink="/register">Regístrate aquí</a>
+    </p>
+  </div> <!-- cierre correcto de login-form -->
+
+  <!-- Columna derecha con imagen -->
+  <div class="login-image"></div>
+</div> <!-- cierre correcto de login-container -->

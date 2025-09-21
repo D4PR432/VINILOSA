@@ -1,0 +1,65 @@
+<!-- home.component.html -->
+<!-- Barra superior -->
+<div class="topbar">
+  <!-- Botón menú hamburguesa (solo visible en móvil) -->
+  <button class="menu-toggle" (click)="toggleMenu()" *ngIf="isMobile">
+    <i class="pi pi-bars"></i>
+  </button>
+
+  <div class="logo">Vinilosa</div>
+
+  <div class="search-container">
+    <input pInputText type="text" placeholder="Búsqueda" />
+    <button pButton icon="pi pi-search" class="search-btn"></button>
+  </div>
+
+  <div class="actions desktop-only">
+    <button
+      pButton
+      icon="pi pi-shopping-cart"
+      class="p-button-rounded cart-btn">
+    </button>
+    <button
+      pButton
+      icon="pi pi-user"
+      class="p-button-rounded user-btn"
+      routerLink="/login">
+    </button>
+  </div>
+</div>
+
+<!-- Menú inferior (solo en desktop) -->
+<div class="menu-bar desktop-only">
+  <a href="#">Categorías</a>
+  <a href="#">Ofertas</a>
+  <a href="#">Más Vendidos</a>
+  <a href="#">Artistas</a>
+  <a href="#">Conócenos más</a>
+</div>
+
+<!-- Menú hamburguesa desplegable en móvil -->
+<div class="mobile-menu" *ngIf="showMobileMenu && isMobile">
+  <a href="#">Categorías</a>
+  <a href="#">Ofertas</a>
+  <a href="#">Más Vendidos</a>
+  <a href="#">Artistas</a>
+  <a href="#">Conócenos más</a>
+</div>
+
+<!-- Contenido -->
+<div class="content">
+  <h3>Vistos Recientemente</h3>
+  <div class="grid">
+    <div class="col-3" *ngFor="let disco of discos">
+      <p-card [header]="disco.nombre" class="vinilo-card">
+        <img [src]="disco.imagen" alt="{{disco.nombre}}" class="vinilo-img">
+      </p-card>
+    </div>
+  </div>
+</div>
+
+<!-- Botones fijos en móvil -->
+<div class="mobile-actions" *ngIf="isMobile">
+  <button pButton icon="pi pi-user" class="p-button-rounded user-btn" routerLink="/login"></button>
+  <button pButton icon="pi pi-shopping-cart" class="p-button-rounded cart-btn"></button>
+</div>

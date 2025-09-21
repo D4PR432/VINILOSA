@@ -1,0 +1,196 @@
+/*home.component.css
+/* === FONDO GENERAL === */
+:host {
+    display: block;
+    background-color: #1A1D32; /* Azul Oscuro */
+    min-height: 100vh;
+    color: #E4E4E7; /* Gris Claro */
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* === NAVBAR SUPERIOR === */
+.topbar {
+    background-color: #2C2F3A; /* Gris Carbón */
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.8rem 2rem;
+}
+
+.logo {
+    font-size: 1.4rem;
+    font-weight: bold;
+    color: #E4E4E7;
+}
+
+/* Buscador centrado */
+.search-container {
+    display: flex;
+    align-items: center;
+    flex: 1;
+    justify-content: center;
+    max-width: 500px;
+    position: relative;
+}
+
+.search-container input {
+    width: 100%;
+    padding: 0.6rem 2.5rem 0.6rem 1rem;
+    border-radius: 25px;
+    border: none;
+    background-color: #ffffff; /* Blanco */
+    color: #1A1D32;
+    font-size: 1rem;
+}
+
+.search-btn {
+    position: absolute;
+    right: 5px;
+    background: none !important;
+    border: none !important;
+    color: #1A1D32 !important;
+    font-size: 1.2rem;
+}
+
+/* Botones carrito y usuario */
+.actions {
+    display: flex;
+    gap: 1rem; /* separación */
+}
+
+.cart-btn, .user-btn {
+    background-color: #00BFA6 !important; /* Turquesa */
+    border: none !important;
+    color: #1A1D32 !important;
+    width: 50px; /* tamaño */
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.4rem !important; /* íconos más grandes */
+}
+
+/* === MENÚ INFERIOR === */
+.menu-bar {
+    background-color: #2C2F3A;
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    padding: 0.6rem 0;
+}
+
+.menu-bar a {
+    text-decoration: none;
+    color: #E4E4E7;
+    font-weight: 500;
+}
+
+.menu-bar a:hover {
+    color: #00BFA6; /* Hover turquesa */
+}
+
+/* === CONTENIDO === */
+.content {
+    padding: 2rem;
+    text-align: center;
+}
+
+.content h3 {
+    color: #E4E4E7;
+    margin-bottom: 1.5rem;
+}
+
+.vinilo-card {
+    background-color: #2C2F3A !important;
+    border-radius: 12px;
+    color: #E4E4E7;
+}
+
+.vinilo-img {
+    width: 100%;
+    border-radius: 8px;
+}
+
+/* ==== ESTILOS BASE (igual que antes) ==== */
+.topbar {
+  background-color: #2C2F3A;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.8rem 1rem;
+}
+
+.logo {
+  font-size: 1.4rem;
+  font-weight: bold;
+  color: #E4E4E7;
+}
+
+/* Menú hamburguesa */
+.menu-toggle {
+  background: none;
+  border: none;
+  color: #E4E4E7;
+  font-size: 1.5rem;
+  cursor: pointer;
+  margin-right: 1rem;
+}
+
+/* Ocultar en móvil */
+.desktop-only {
+  display: flex;
+}
+
+.mobile-menu {
+  background-color: #2C2F3A;
+  display: flex;
+  flex-direction: column;
+  padding: 1rem;
+}
+
+.mobile-menu a {
+  text-decoration: none;
+  color: #E4E4E7;
+  padding: 0.5rem 0;
+}
+
+.mobile-menu a:hover {
+  color: #00BFA6;
+}
+
+/* Botones fijos en móvil */
+.mobile-actions {
+  position: fixed;
+  bottom: 15px;
+  left: 0;
+  right: 0;
+  display: flex;
+  justify-content: space-between;
+  padding: 0 30px;
+}
+
+.mobile-actions .user-btn {
+  background-color: #00BFA6 !important;
+}
+
+.mobile-actions .cart-btn {
+  background-color: #00BFA6 !important;
+}
+
+/* ==== RESPONSIVE ==== */
+@media (max-width: 768px) {
+  .desktop-only {
+    display: none !important;
+  }
+
+  .search-container {
+    flex: 1;
+    max-width: 100%;
+  }
+
+  .search-container input {
+    font-size: 0.9rem;
+  }
+}

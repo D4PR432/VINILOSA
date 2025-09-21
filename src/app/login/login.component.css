@@ -1,0 +1,84 @@
+/*login.componet.css*/
+/* Contenedor principal */
+.login-container {
+  display: flex;
+  height: 100vh;
+  width: 100%;
+}
+
+/* Columna izquierda (formulario) */
+.login-form {
+  flex: 1;
+  background-color: #1A1D32;
+  color: #E4E4E7;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 40px;
+  box-sizing: border-box;
+}
+
+.login-form h2 {
+  margin-bottom: 20px;
+  color: #00BFA6;
+}
+
+/* Estilo campos */
+.p-inputtext {
+  background-color: #ffffff;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 10px;
+  width: 100%;
+  color: #1A1D32;
+  font-size: 15px;
+  box-sizing: border-box;
+}
+
+.p-field {
+  margin-bottom: 20px;
+}
+
+.login-btn {
+  background-color: #00BFA6 !important;
+  border: none;
+  color: white;
+  width: 100%;
+  font-size: 16px;
+  padding: 12px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* Columna derecha (imagen de fondo) */
+.login-image {
+  flex: 1;
+  background-image: url('/assets/img/login-bg.png');
+  background-size: cover;
+  background-position: center;
+}
+
+/* 🔥 RESPONSIVE - MOBILE */
+@media (max-width: 768px) {
+  .login-container {
+    justify-content: center;
+    align-items: center;
+    background-image: url('/assets/img/login-bg.png');
+    background-size: cover;
+    background-position: center;
+  }
+
+  /* El formulario será un recuadro centrado */
+  .login-form {
+    flex: none;
+    width: 90%;
+    max-width: 400px;
+    background-color: rgba(26, 29, 50, 0.95); /* mismo azul oscuro pero con opacidad */
+    border-radius: 12px;
+    padding: 30px;
+  }
+
+  .login-image {
+    display: none; /* Ocultar en móvil */
+  }
+}
